@@ -2,9 +2,12 @@
 
 ## 1. Overview
 
-`probe` is a command-line tool that tests TCP connectivity to a given host and port.
+`probe` is a command-line tool that tests TCP connectivity to a given 
+host and port.
 
-It performs a single connection attempt, measures the time required to establish the connection, and reports the result in a simple, script-friendly format suitable for use in shell pipelines.
+It performs a single connection attempt, measures the time required to 
+establish the connection, and reports the result in a simple, 
+script-friendly format suitable for use in shell pipelines.
 
 ---
 
